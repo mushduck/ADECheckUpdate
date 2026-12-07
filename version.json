@@ -1,5 +1,5 @@
 {
-  "version": "2.0.7.5",
+  "version": "2.0.7.6",
   "url": "https://github.com/mushduck/ADECheckUpdate/releases/latest",
-  "notes": "v2.0.7.5: 安卓原生UI与按钮样式对齐、移动存档直接导入、联网更新检测"
+  "notes": "v2.0.7.6: 游戏tick与UI性能优化、维度与顶部实时刷新、佩勒现实卡顿修复"
 }
