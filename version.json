@@ -1,5 +1,5 @@
 {
-  "version": "2.0.7.6",
+  "version": "2.0.7.7",
   "url": "https://github.com/mushduck/ADECheckUpdate/releases/latest",
-  "notes": "v2.0.7.6: 游戏tick与UI性能优化、移动端界面重构（维度/黑洞脉冲/莱特拉/充能与Acrylic主题/符文浮窗/标签页弹窗）"
+  "notes": "v2.0.7.7: 移动端UI重构（维度与重置排版、黑洞脉冲/激发天界物质两行对齐、莱特拉暗物质维度与Acrylic兼容性、充能与打破无限配色、符文浮窗放大与滑动收起、标签页弹窗宽度修复）"
 }
